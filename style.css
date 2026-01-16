@@ -1,0 +1,227 @@
+:root {
+    --primary-color: #1a73e8;
+    --primary-hover: #1557b0;
+    --success-color: #28a745;
+    --danger-color: #d93025;
+    --bg-body: #f0f2f5;
+    --bg-card: #ffffff;
+    --text-main: #333333;
+    --text-muted: #666666;
+    --border-color: #e1e4e8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 950px;
+    margin: 20px auto;
+    background: var(--bg-card);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+fieldset {
+    border: 2px solid var(--border-color);
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    transition: border-color 0.3s ease;
+}
+
+fieldset:focus-within {
+    border-color: var(--primary-color);
+}
+
+legend {
+    padding: 0 15px;
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 1.1em;
+    text-transform: uppercase;
+}
+
+.form-row {
+    display: flex;
+    margin-bottom: 18px;
+    align-items: center;
+    gap: 10px;
+}
+
+.label-text {
+    width: 160px;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.dots {
+    width: 20px;
+    color: #ccc;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.15);
+}
+
+.radio-group {
+    display: flex;
+    gap: 25px;
+    flex: 1;
+}
+
+.radio-group label {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-kirim {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    font-size: 16px;
+    transition: background 0.3s, transform 0.2s;
+    box-shadow: 0 4px 6px rgba(26, 115, 232, 0.2);
+}
+
+.btn-kirim:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+.btn-kirim:active {
+    transform: translateY(0);
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+}
+
+th {
+    background: #f8f9fa;
+    color: var(--primary-color);
+    padding: 18px 15px;
+    text-align: left;
+    font-size: 14px;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--border-color);
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+    background: #fff;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background-color: #fcfcfc;
+}
+
+.thumb {
+    width: 90px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    transition: transform 0.3s ease;
+}
+
+.thumb:hover {
+    transform: scale(1.1);
+}
+
+.wa-link {
+    color: var(--success-color);
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.wa-link:hover {
+    text-decoration: underline;
+}
+
+.btn-edit {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+.btn-del {
+    color: var(--danger-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.btn-del:hover {
+    background: rgba(217, 48, 37, 0.05);
+}
+
+@media (max-width: 600px) {
+    .form-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .label-text {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    .dots {
+        display: none;
+    }
+}
